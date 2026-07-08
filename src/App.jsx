@@ -3,7 +3,7 @@ import Main_Page from "./Main_Page";
 import Login from "./Login";
 
 // export const serverRoute = 'http://localhost:8080'
-export const serverRoute = "https://kr-t-se.onrender.com";
+export const serverRoute = "https://test-production-1368.up.railway.app";
 export const token = localStorage.getItem("token");
 function App() {
   return (
